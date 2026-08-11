@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Tour Computer Sciece 2026</title>
+    <link rel="website icon" href="dit.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- LOADING SCREEN -->
+    <!-- ============================================ -->
+    <div id="loading-screen">
+        <div class="loader-container">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Sei Prosesu Buka...</div>
+            <div class="loader-progress">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- BACK TO TOP BUTTON -->
+    <!-- ============================================ -->
+    <button id="back-to-top" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ============================================ -->
+    <!-- NAVBAR -->
+    <!-- ============================================ -->
+    <nav id="navbar" role="navigation" aria-label="Navigasi utama">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <a href="#home">
+                    <i><img src="dit.png" width="40" height="40"></i>
+                    <span> STUDY <span class="highlight">TOUR</span> <span>CS-<span class="highlight">2026</span></span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">Konaba</a></li>
+                <li><a href="#timeline" class="nav-link">Viazen</a></li>
+                <li><a href="#gallery" class="nav-link">Imagen</a></li>
+                <li><a href="#video" class="nav-link">Video</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+         <!-- ============================================ -->
+    <!-- HOME / HERO SECTION -->
+    <!-- ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        
+              <!-- SLIDESHOW IMAGES - Background -->
+        <div class="hero-slideshow">
+            <div class="slideshow-container">
+                <div class="slide-track">
+                    <!-- Slide 1 -->
+                    <div class="slide">
+                        <img src="q.jpg" loading="lazy">
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <img src="w.jpg" loading="lazy">
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <img src="a.jpg"  loading="lazy">
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="slide">
+                        <img src="iii3.jpg"  loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <!-- Slide indicators -->
+            <div class="slide-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+
+                <h1 class="hero-title">
+                    <span class="fade-in-up"> STUDY TOUR DEPARTAMETU</span>
+                    <span class="fade-in-up delay-1">COMPUTER SCIENCE (DIT)</span>
+                    <span class="fade-in-up delay-2">ITS Surabaya-Indonesia, 04-11/07/2026</span>
+                </h1>
+
+                <div class="hero-buttons fade-in-up delay-4">
+                    <a href="#gallery" class="btn btn-primary">
+                        <i class="fas fa-images"></i> Hare Imagen
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i> Konaba
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    <!-- ============================================ -->
+    <!-- ABOUT SECTION -->
+    <!-- ============================================ -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kona-ba Aktividade</span>
+                <h2 class="section-title">Study Tour iha <span class="highlight-text">ITS Surabaya</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">
+                    Programa Study Tour, akadémika ida ho objetivu atu habelar estudante sira-nia koñesimentu no esperiénsia iha área teknolojia no edukasaun.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Objetivu Aktividade</h3>
+                    <p>
+                        Study Tour akadémika ida-ne'e hala'o atu fornese ba estudante sira esperiénsia 
+                        direta kona-ba sistema edukasaun no teknolojia iha Institutu Teknolojia Sepuluh 
+                        Nopember (ITS) Surabaya, no mós site visit ba fatin potensiál turizmu 
+                        Animal no Jatim Park 1
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <strong>101 Partesipantes</strong>
+                                <span>6 Dosente & 95 Estudante</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <div>
+                                <strong>Workshop no Aula Loron 3 iha</strong>
+                                <span>Kampus ITS Surabaya, Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-tree"></i>
+                            <div>
+                                <strong>Site Visit Loron 1 </strong>
+                                <span>Malang, Kota Batu, Jawa Timur Park1</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-calendar-week"></i>
+                            <div>
+                                <strong>Loron 4 Viazen </strong>
+                                <span>Oe-Cusse-Kupang-Surabaya, Surabaya-Kupang-Oe-Cusse</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- TIMELINE SECTION -->
+    <!-- ============================================ -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Viajen</span>
+                <h2 class="section-title">Tempu ba <span class="highlight-text">Aktividade</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">viajen no atividade sira husi inísiu to'o remata</p>
+            </div>
+
+            <div class="timeline-wrapper">
+                <!-- Hari 1 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 1</span>
+                            <span class="timeline-date">Star Viajen</span>
+                        </div>
+                        <h3>Oe-Cusse → Kupang</h3>
+                        <p>
+                            Viajen hahú husi Oe-cusse no dirije ba Kupang, deskansa kalan ida maka hafoin kontinua ba Surabaya. 
+                            
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-map-marker-alt"></i> Oe-Cusse</span>
+                            <span><i class="fas fa-arrow-right"></i></span>
+                            <span><i class="fas fa-map-marker-alt"></i> Kupang</span>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 2</span>
+                            <span class="timeline-date">kontinua Viajen</span>
+                        </div>
+                        <h3>Kupang → Surabaya</h3>
+                        <p>
+                            Viajen hahú husi Kupang no dirije ba Surabaya, durante oras rua, to'o Surabaya ba kedan tempat Binatag Surabaya depos mak ba Hotel hodi deskansa atu tuir Aktividade Workshop no Aula iha ITS. 
+                            
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-map-marker-alt"></i> Kupang</span>
+                            <span><i class="fas fa-arrow-right"></i></span>
+                            <span><i class="fas fa-map-marker-alt"></i> Surabaya</span>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hari 2 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 3</span>
+                            <span class="timeline-date">Atividade Akadémika</span>
+                        </div>
+                        <h3>Atividade ITS Surabaya</h3>
+                        <p>
+                            Loron Primeru atividade  iha Kampus Institutu Teknolojia Sepuluh Nopember (ITS)
+                             Surabaya, hahau Abertura iha DEPARTAMETU Teknik Informatik  no vizita area Departametu Teknik Informatika
+                             depois tuir iha laboratóriu Progreming II, ho matreia Dezaing Tingking no Artificial Inteligen AI.
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-chalkboard"></i> Sesaun Akademika</span>
+                            <span><i class="fas fa-flask"></i> Lab</span>
+                            <span><i class="fas fa-users"></i> Diskusaun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hari 3 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 4</span>
+                            <span class="timeline-date">Atividade Akadémika</span>
+                        </div>
+                        <h3>Atividade ITS Surabaya</h3>
+                        <p>
+                            Loron dahaat atividade  iha ITS Surabaya inklui vijita Galari Reset dan inovasi Teknolojia no workshop, kontinua aula ba materia LLM, Chatboot AI no NLP iha Departametu Teknik Informatik, laboratorium Progreming II 
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-laptop"></i> Workshop</span>
+                            <span><i class="fas fa-presentation"></i> Vijita Galeri Riset</span>
+                            <span><i class="fas fa-book"></i> Aula</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 5</span>
+                            <span class="timeline-date">Atividade Akadémika</span>
+                        </div>
+                        <h3>Atividade ITS Surabaya</h3>
+                        <p>
+                            Loron dalima atividade  iha ITS Surabaya inklui vijita Global Enggment, Rektorik, Biblioteka no 
+                            Aual iha Departamentu Teknik Informasi inklui Ensera Aktividade Workshop durante Loron 3 iha ITS, 
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-laptop"></i> Workshop</span>
+                            <span><i class="fas fa-presentation"></i> Vijita </span>
+                            <span><i class="fas fa-book"></i> Aula</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hari 4 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 6</span>
+                            <span class="timeline-date">Turuzmu </span>
+                        </div>
+                        <h3>Kota Batu & Jatim Park 1</h3>
+                        <p>
+                            Vizita fatin turizmu iha Malang, Kota Batu, Jawa Timur Park 1.
+                            no Viazen Fila ba Hotel Surabaya.
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-tree"></i> Kota Batu</span>
+                            <span><i class="fas fa-utensils"></i> turizmu Kulinariu</span>
+                            <span><i class="fas fa-home"></i> Fila</span>
+                        </div>
+                    </div>
+                </div>
+
+                     <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 7</span>
+                            <span class="timeline-date">Viajen Fila</span>
+                        </div>
+                        <h3>Surabaya → Kupang  </h3>
+                        <p>
+                            Viajen fila  husi Surabaya mai fali Kupang, durante oras rua, to'o Kupang han no Deskans. 
+                            
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-map-marker-alt"></i> Surabaya</span>
+                            <span><i class="fas fa-arrow-right"></i></span>
+                            <span><i class="fas fa-map-marker-alt"></i> Kupang</span>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                           <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="timeline-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-day">Loron 8</span>
+                            <span class="timeline-date"> Viajen  Fila</span>
+                        </div>
+                        <h3>Kupang → Oe-Cusse</h3>
+                        <p>
+                            Viajen fila husi Kupang mai Oe-Cusse, Aktividade Study Tour lao ho Susesu
+                            viazen fila partesipante kompletu durante Study Tour
+                            
+                        </p>
+                        <div class="timeline-tags">
+                            <span><i class="fas fa-map-marker-alt"></i> Oe-Cusse</span>
+                            <span><i class="fas fa-arrow-right"></i></span>
+                            <span><i class="fas fa-map-marker-alt"></i> Kupang</span>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- GALLERY SECTION -->
+    <!-- ============================================ -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Dokumentasaun</span>
+                <h2 class="section-title">Galeri <span class="highlight-text">Foto</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Dokumentasaun Viajen Aktividade STUDY TOUR Durante Semana 1</p>
+            </div>
+
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Hotu-hotu</button>
+                <button class="filter-btn" data-filter="perjalanan">Viajen</button>
+                <button class="filter-btn" data-filter="its1">ITS Loron 1</button>
+                <button class="filter-btn" data-filter="its2">ITS Loron 2</button>
+                <button class="filter-btn" data-filter="its3">ITS Loron 3</button>
+                <button class="filter-btn" data-filter="batu">Site Visit</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Perjalanan (4 foto) -->
+                <div class="gallery-item reveal" data-category="perjalanan">
+                    <img src="v1.jpg" alt="Viajen husi Oe-Cusse ba Kupang, Ekipa Study Tour DITKREO, Bording hotu no Pose hamutuk iha Perbatasan Napan" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                       <center> <span>Viajen husi Oe-Cusse ba Kupang, Ekipa Study Tour DITKREO, Bording hotu no Pose hamutuk iha Perbatasan Napan</span></center>
+                    </div>
+                </div>
+    
+                <div class="gallery-item reveal" data-category="perjalanan">
+                    <img src="v5.jpg" alt="Hotel Saihit Timo-re" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Hotel Saihit Timo-re Kupang</span>
+                    </div>
+                </div>
+               
+
+                <!-- ITS Hari 1 (3 foto) -->
+                 
+                <div class="gallery-item reveal" data-category="its1">
+                    <img src="i2.jpg" alt="Abertura Workshop iha Departamentu Teknik Informatik ITS" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Loron 1 iha ITS, hahu ho Abertura Workshop iha Departamentu Teknik Informatik ITS</span>
+                    </div>
+                </div>
+               
+               
+                <div class="gallery-item reveal" data-category="its1">
+                    <img src="i5.jpg" alt="Alua Dader, Materia Dezaing Tingking" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Depos de Alua dader, Materia Dezaing Tingking</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="its1">
+                    <img src="e.jpg" alt="Depois de Han Meudia, Pose Hamutuk" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Depois de Han Meudia, Pose Hamutuk</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="its1">
+                    <img src="i4.jpg" alt="Aula Meudia, Artificial Inteligen (AI)" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Depois de Aula Meudia, Artificial Inteligen (AI)</span>
+                    </div>
+                </div>
+
+                <!-- ITS Hari 2 (3 foto) -->
+  
+                 <div class="gallery-item reveal" data-category="its2">
+                    <img src="q.jpg" alt="Foto hamutuk iha Gedung Galeri Riset dan Informasi Teknolojia ITS" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                       <center> <span>Foto hamutuk iha Gedung Galeri Riset dan Informasi Teknolojia ITS</span></center>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="its2">
+                    <img src="ii4.jpg" alt="Aula Dader, Materia LLM oinsa Dezenvolve Chatboot AI" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                       <center> <span>Foto hamutuk Depois de Aula Dader, Materia LLM oinsa Dezenvolve Chatboot AI</span></center>
+                    </div>
+                </div>
+               
+                <div class="gallery-item reveal" data-category="its2">
+                    <img src="ii7 (1).jpg" alt="Aula Meidia, materia NLP oinsa ita Ema Komprede Lingua Natural Sistema neebe Prosesu " loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                      <center>  <span>Kontinua Aula Meidia, materia NLP oinsa ita Ema Komprede Lingua Natural Sistema neebe Prosesu</span></center> 
+                   </div>
+                </div>
+               
+
+                <!-- ITS Hari 3 (3 foto) -->
+                
+                <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii2.jpg" alt="Hasai Pose hamutuk iha Bola Dunia ITS" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Foto hamutuk iha Bola Dunia ITS</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii3.jpg" alt="Vizita Biblioteka ITS" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Vizita Biblioteka ITS</span>
+                    </div>
+                </div>
+                 <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii5.jpg" alt="Sering Aula ITS " loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                       <center> <span>Sering Aula ho Kaka sira husi Departamentu Teknik Informasi ITS Tower 2</span>
+                    </center></div>
+                </div>
+                 <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii4.jpg" alt=" Sering Aula husi DIT" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                       <center> <span>Aprezenta Mini Prozek durante hetan iha ITS, oinsa fo solusaun uza AI</span>
+                    </center></div>
+                </div>
+                <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii8.jpg" alt="Ensera Workshop" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Ensera Workshop</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="its3">
+                    <img src="iii7.jpg" alt="Foto hamutuk antes Fahemalu" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Foto hamutuk antes Fahemalu iha kampus ITS</span>
+                    </div>
+                </div>
+                 
+
+                <!-- Kota Batu (3 foto) -->
+                <div class="gallery-item reveal" data-category="batu">
+                    <img src="s.jpg" alt="Fatin Turizmu Animal" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Fatin Turizmu Animal</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="batu">
+                    <img src="vw.jpg" alt="Dokumentasaun Jawa Timur Park 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Dokumentasaun Jawa Timur Park 1</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="batu">
+                    <img src="w.jpg" alt="Fatin Turizmu Malang, Kota Batu, Jawa Timu" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Fatin Turizmu Malang, Kota Batu, Jawa Timur Park 1</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="batu">
+                    <img src="we.jpg" alt="Dokumentasaun Jawa Timur Park 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Dokumentasaun Jawa Timur Park 1</span>
+                    </div>
+                </div>
+               
+                <div class="gallery-item reveal" data-category="batu">
+                    <img src="wr.jpg" alt="Dokumentasaun Jawa Timur Park 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Dokumentasaun Jawa Timur Park 1</span>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="gallery-more">
+                <p><i class="fas fa-camera"></i> 20 Foto neebe sai hanesan Dokumentasaun</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- LIGHTBOX MODAL -->
+    <!-- ============================================ -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Tutup">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" aria-label="Sebelumnya">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" aria-label="Berikutnya">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-caption">
+                <span id="lightbox-caption-text">Foto</span>
+                <span id="lightbox-counter">1 / 19</span>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================ -->
+    <footer class="footer">
+                
+            <div class="footer-bottom">
+             <marquee>   <p>
+                    &copy; 04-11/07/2026 <strong>Dokumentasaun Study Tour</strong>. &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                      &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp;
+                    Dezenvolve Husi <i class="fas fa-heart" style="color: #FFC107;"></i> 
+                    Ekipa Study Tour DITKREO
+                </p></marquee>
+            </div>
+        
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- JAVASCRIPT -->
+    <!-- ============================================ -->
+    <script src="script.js"></script>
+</body>
+</html>
